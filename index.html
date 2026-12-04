@@ -380,6 +380,13 @@ dialog form{grid-template-columns:minmax(0,1fr)}
 
 .segue .loop{width:220px;right:-36px;top:20px}
 @media(max-width:900px){.segue .loop{width:104px;right:-18px;top:10px}.segue h2{margin-top:70px}}
+
+/* v13: logo do hero aparece sobre a foto (fade up; só fade com movimento reduzido) */
+@keyframes logo-sobe{from{opacity:0;translate:0 48px}to{opacity:1;translate:0 0}}
+@keyframes logo-fade{from{opacity:0}to{opacity:1}}
+.h-photo .foto-logo{animation:logo-sobe 1.5s cubic-bezier(.2,.7,.2,1) .7s both}
+@media(prefers-reduced-motion:reduce){.h-photo .foto-logo{animation:logo-fade 1.8s ease .7s both}}
+@media print{.h-photo .foto-logo{animation:none}}
 </style></head><body id="topo"><div class="page"><header class="hero3">
 <nav class="nav" aria-label="Menu principal"><a class="home" href="#topo"><svg class="navmark" viewBox="576 62 258 254" role="img" aria-label="Casa com Assinatura"><image href="assets/77352cb56229.webp" width="900" height="506"/></svg></a><div class="links"><a href="#sobre">A websérie</a><a href="#episodios">Episódios</a><a href="#empreendimentos">Empreendimentos</a><a href="#aqua">AQUA-HQE™</a><a href="#apresentadora">Apresentadora</a></div>
 <div class="acts"><a class="btn small branco" href="#episodios"><span class="lg">Assistir aos </span>Episódios</a><button type="button" class="btn small verde open"><span class="lg">Quero receber as atualizações</span><span class="sm">Receber</span></button></div></nav>
