@@ -387,6 +387,31 @@ dialog form{grid-template-columns:minmax(0,1fr)}
 .h-photo .foto-logo{animation:logo-sobe 1.5s cubic-bezier(.2,.7,.2,1) .7s both}
 @media(prefers-reduced-motion:reduce){.h-photo .foto-logo{animation:logo-fade 1.8s ease .7s both}}
 @media print{.h-photo .foto-logo{animation:none}}
+
+/* v14: chamadas sobre a ilustração e painel maior embaixo */
+.casa{position:relative;margin:20px 0 8px}
+.house .casa svg{margin:0}
+.casa .tab.pino{position:absolute;translate:0 -50%;white-space:nowrap;font-size:clamp(12px,1.25vw,16px);font-weight:700;padding:.75em 1.2em;line-height:1.2;border:2px solid var(--roxo);background:#fff;color:var(--roxo);box-shadow:0 8px 20px rgba(60,28,100,.14);transition:background-color .2s,color .2s,scale .2s}
+.casa .tab.pino.meio{translate:-50% -50%}
+.casa .tab.pino.dir{translate:-100% -50%}
+.casa .tab.pino:hover{scale:1.05}
+.casa .tab.pino[aria-pressed=true]{background:var(--roxo);color:#fff}
+.casa .tab.pino:focus-visible{outline:3px solid var(--verde);outline-offset:3px}
+@media(min-width:761px){.casa ~ .tabs{display:none}}
+.casa ~ div[aria-live]{text-align:center;min-height:150px}
+.casa ~ div[aria-live] .panel h3{font-size:clamp(26px,2.6vw,36px);margin:8px 0 20px}
+.casa ~ div[aria-live] .chips{justify-content:center;gap:14px;padding:0;margin:0}
+.casa ~ div[aria-live] .chips li{font-size:clamp(16px,1.35vw,19px);padding:14px 28px;border-radius:24px 0 24px 0}
+@keyframes chega{from{opacity:0;translate:0 14px}}
+.panel.on h3,.panel.on li{animation:chega .45s ease both}
+.panel.on li:nth-child(2){animation-delay:.07s}.panel.on li:nth-child(3){animation-delay:.14s}.panel.on li:nth-child(4){animation-delay:.21s}.panel.on li:nth-child(5){animation-delay:.28s}
+@media(prefers-reduced-motion:reduce){@keyframes chega{from{opacity:0}}}
+/* o selo gira sempre, inclusive com movimento reduzido, a pedido */
+@keyframes gira-selo{to{rotate:360deg}}
+.solar .selo .anel{animation:gira-selo 40s linear infinite}
+@media(max-width:760px){.casa .tab.pino{display:none}
+ .casa ~ .tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.casa ~ .tabs .tab{border-radius:18px;font-size:13px;padding:11px 10px;line-height:1.25}
+ .casa ~ div[aria-live]{min-height:210px}.casa ~ div[aria-live] .chips{gap:8px}.casa ~ div[aria-live] .chips li{padding:11px 18px;border-radius:18px 0 18px 0}}
 </style></head><body id="topo"><div class="page"><header class="hero3">
 <nav class="nav" aria-label="Menu principal"><a class="home" href="#topo"><svg class="navmark" viewBox="576 62 258 254" role="img" aria-label="Casa com Assinatura"><image href="assets/77352cb56229.webp" width="900" height="506"/></svg></a><div class="links"><a href="#sobre">A websérie</a><a href="#episodios">Episódios</a><a href="#empreendimentos">Empreendimentos</a><a href="#aqua">AQUA-HQE™</a><a href="#apresentadora">Apresentadora</a></div>
 <div class="acts"><a class="btn small branco" href="#episodios"><span class="lg">Assistir aos </span>Episódios</a><button type="button" class="btn small verde open"><span class="lg">Quero receber as atualizações</span><span class="sm">Receber</span></button></div></nav>
@@ -424,7 +449,7 @@ dialog form{grid-template-columns:minmax(0,1fr)}
 <section class="house"><div class="wrap">
  <h2>O que você vai encontrar?</h2>
  <p class="lead">Em cada episódio, exploramos soluções e decisões de projeto que demonstram como a sustentabilidade pode estar presente em diferentes aspectos de uma edificação.</p>
- <svg viewBox="340 190 1470 800" aria-label="Casa em corte com quatro pontos de interesse"><image href="assets/1e0ade5fcce8.webp" width="2000" height="1129"/><circle class="spot" data-g="efi" cx="597" cy="374" r="64" tabindex="0" role="button" aria-label="Eficiência e recursos"/><circle class="spot" data-g="sus" cx="1031" cy="417" r="64" tabindex="0" role="button" aria-label="Sustentabilidade e bem-estar"/><circle class="spot" data-g="tec" cx="1732" cy="337" r="64" tabindex="0" role="button" aria-label="Tecnologia e inovação"/><circle class="spot" data-g="qua" cx="958" cy="920" r="64" tabindex="0" role="button" aria-label="Qualidade construtiva"/></svg>
+ <div class="casa"><svg viewBox="340 190 1470 800" aria-label="Casa em corte com quatro pontos de interesse"><image href="assets/1e0ade5fcce8.webp" width="2000" height="1129"/><circle class="spot" data-g="efi" cx="597" cy="374" r="50" aria-hidden="true"/><circle class="spot" data-g="sus" cx="1031" cy="417" r="50" aria-hidden="true"/><circle class="spot" data-g="tec" cx="1732" cy="337" r="50" aria-hidden="true"/><circle class="spot" data-g="qua" cx="958" cy="920" r="50" aria-hidden="true"/></svg><button type="button" class="tab pino meio" data-g="efi" aria-pressed="false" style="left:17.48%;top:12.25%">Eficiência e recursos</button><button type="button" class="tab pino meio" data-g="sus" aria-pressed="false" style="left:47.01%;top:17.50%">Sustentabilidade e bem-estar</button><button type="button" class="tab pino dir" data-g="tec" aria-pressed="false" style="left:99.32%;top:7.75%">Tecnologia e inovação</button><button type="button" class="tab pino meio" data-g="qua" aria-pressed="false" style="left:42.04%;top:81.00%">Qualidade construtiva</button></div>
  <div class="tabs"><button type="button" class="tab" data-g="efi" aria-pressed="false">Eficiência e recursos</button><button type="button" class="tab" data-g="sus" aria-pressed="false">Sustentabilidade e bem-estar</button><button type="button" class="tab" data-g="tec" aria-pressed="false">Tecnologia e inovação</button><button type="button" class="tab" data-g="qua" aria-pressed="false">Qualidade construtiva</button></div>
  <div aria-live="polite"><div class="panel" data-g="efi"><h3>Eficiência e recursos</h3><ul class="chips"><li>Eficiência energética</li><li>Gestão de resíduos</li><li>Otimização de recursos</li><li>Economia</li></ul></div><div class="panel" data-g="sus"><h3>Sustentabilidade e bem-estar</h3><ul class="chips"><li>Sustentabilidade</li><li>Biofilia</li><li>Saúde</li><li>Bem-estar</li><li>Conforto</li></ul></div><div class="panel" data-g="tec"><h3>Tecnologia e inovação</h3><ul class="chips"><li>Tecnologia</li><li>Inovação</li><li>Desempenho</li><li>Autonomia</li></ul></div><div class="panel" data-g="qua"><h3>Qualidade construtiva</h3><ul class="chips"><li>Qualidade construtiva</li><li>Arquitetura</li><li>Segurança</li><li>Acessibilidade</li><li>Revitalização</li></ul></div></div>
 </div></section>
