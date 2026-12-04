@@ -234,15 +234,6 @@ body{background:#E4E3E8}
 
 /* v8 */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.h-text h1 .h-logo{display:block;width:250px;max-width:100%;height:auto;margin:0 0 18px}
-@media(min-width:1200px){
- .nav .home{visibility:hidden}
- .h-text{align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:26px 22px 20px clamp(32px,3vw,48px)}
- .h-text h1{font-size:clamp(26px,2.3vw,32px);line-height:1.1}
- .h-text h1 .h-logo{width:clamp(208px,18.5vw,258px);margin-bottom:16px}
- .h-text h1 .kicker{font-size:11px;margin-bottom:10px}
- .h-text p:last-child{font-size:14px;margin-top:12px;line-height:1.5}
-}
 .btn.verde,.pill.verde,.pill.terra,.chips li,.commit.verde,.commit.terra{color:#fff}
 .btn.share{display:inline-flex;align-items:center;gap:8px;background:transparent;border:2px solid var(--verde);color:var(--tinta)}
 .btn.share svg{width:18px;height:18px;color:var(--verde)}
@@ -283,13 +274,23 @@ body{background:#E4E3E8}
 .brands img{width:368px;max-width:100%;border-left:1px solid #dcd8e4;padding-left:8px}
 @media(max-width:760px){.brands{justify-content:center;gap:22px}.brands img{width:320px;border-left:0;padding-left:0}}
 .cols h4:has(+ .social){margin-bottom:26px}
+
+/* v9 */
+.h-photo{position:relative}
+.h-photo::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 52% 58% at 80% 82%,rgba(14,10,20,.55),rgba(14,10,20,0) 100%);pointer-events:none}
+.h-photo .foto-logo{position:absolute;z-index:1;right:4.5%;bottom:9%;width:41%;height:auto;aspect-ratio:814/372;filter:drop-shadow(0 2px 14px rgba(0,0,0,.35))}
+@media(max-width:1199px){.h-photo .foto-logo{right:3.5%;bottom:7%;width:41%}}
+.logo-card svg[aria-label="Mitre"],.logo-card svg[aria-label="SKR"]{height:51.2px}
+.logo-card svg[aria-label="One Innovation"],.logo-card svg[aria-label^="Setin"]{height:54.4px}
+@media(max-width:900px){.logo-card svg[aria-label="Mitre"],.logo-card svg[aria-label="SKR"]{height:30.4px}.logo-card svg[aria-label="One Innovation"],.logo-card svg[aria-label^="Setin"]{height:32.3px}}
+@media(max-width:560px){.logo-card svg[aria-label="Mitre"],.logo-card svg[aria-label="SKR"]{height:24px}.logo-card svg[aria-label="One Innovation"],.logo-card svg[aria-label^="Setin"]{height:25.5px}}
 </style></head><body id="topo"><div class="page"><header class="hero3">
 <nav class="nav" aria-label="Menu principal"><a class="home" href="#topo"><svg class="navmark" viewBox="576 62 258 254" role="img" aria-label="Casa com Assinatura"><image href="assets/205587189e26.png" width="900" height="506"/></svg></a><div class="links"><a href="#sobre">A websérie</a><a href="#episodios">Episódios</a><a href="#empreendimentos">Empreendimentos</a><a href="#aqua">AQUA-HQE™</a><a href="#apresentadora">Apresentadora</a></div>
 <div class="acts"><a class="btn small branco" href="#episodios"><span class="lg">Assistir aos </span>Episódios</a><button type="button" class="btn small verde open"><span class="lg">Quero receber as atualizações</span><span class="sm">Receber</span></button></div></nav>
-<div class="h-text"><h1><svg class="h-logo" viewBox="43 67 814 372" aria-hidden="true"><image href="assets/205587189e26.png" width="900" height="506"/></svg><span class="sr">Casa com Assinatura: </span><span class="kicker">Websérie da Fundação Vanzolini</span>O futuro da construção começa nas escolhas de hoje.</h1>
+<div class="h-text"><h1><span class="sr">Casa com Assinatura: </span><span class="kicker">Websérie da Fundação Vanzolini</span>O futuro da construção começa nas escolhas de hoje.</h1>
 <p>Explore projetos reais e descubra como arquitetura, engenharia e sustentabilidade se conectam para transformar a maneira de viver.</p></div>
 <div class="h-mods" aria-hidden="true"><i class="m1"></i><i class="m2"></i><i class="m3"></i><i class="m4"></i><i class="m5"></i></div>
-<div class="h-photo"><img width="1672" height="941" fetchpriority="high" src="assets/ec4bc36bf783.jpg" alt="Pai com a filha no colo olhando diante de uma casa com painéis solares"></div>
+<div class="h-photo"><svg class="foto-logo" viewBox="43 67 814 372" role="img" aria-label="Casa com Assinatura"><image href="assets/205587189e26.png" width="900" height="506"/></svg><img width="1672" height="941" fetchpriority="high" src="assets/ec4bc36bf783.jpg" alt="Pai com a filha no colo olhando diante de uma casa com painéis solares"></div>
 </header><main>
 <section class="eps-sec" id="episodios"><div class="wrap">
 <div class="eps-head"><div><p class="kicker">6 episódios lançados quinzenalmente</p><h2>Por trás de cada episódio, um projeto com histórias de boas escolhas.</h2></div>
