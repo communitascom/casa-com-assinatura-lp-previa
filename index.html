@@ -417,6 +417,15 @@ dialog form{grid-template-columns:minmax(0,1fr)}
 .casa .tab.pino.cima{translate:-50% calc(-100% - clamp(8px,.9vw,12px))}
 .casa .tab.pino.baixo{translate:-50% clamp(8px,.9vw,12px)}
 @media(min-width:761px) and (max-width:1000px){.casa .tab.pino{font-size:11.5px;padding:.6em .9em}}
+
+/* v16: foto provisória e redes da apresentadora */
+.photo-slot{display:block;padding:0;overflow:hidden}
+.photo-slot img{display:block;width:100%;height:100%;object-fit:cover}
+.photo-slot .aviso{position:absolute;left:0;bottom:22px;max-width:70%;background:var(--roxo);color:#fff;font-size:13px;font-weight:800;line-height:1.3;padding:10px 18px 10px 16px;border-radius:0 999px 999px 0}
+.iza-redes{display:flex;gap:10px;margin-top:22px}
+.iza-redes a{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--roxo);color:var(--roxo);display:flex;align-items:center;justify-content:center}
+.iza-redes a:hover{background:var(--roxo);color:#fff}
+.iza-redes svg{width:20px;height:20px}
 </style></head><body id="topo"><div class="page"><header class="hero3">
 <nav class="nav" aria-label="Menu principal"><a class="home" href="#topo"><svg class="navmark" viewBox="576 62 258 254" role="img" aria-label="Casa com Assinatura"><image href="assets/77352cb56229.webp" width="900" height="506"/></svg></a><div class="links"><a href="#sobre">A websérie</a><a href="#episodios">Episódios</a><a href="#empreendimentos">Empreendimentos</a><a href="#aqua">AQUA-HQE™</a><a href="#apresentadora">Apresentadora</a></div>
 <div class="acts"><a class="btn small branco" href="#episodios"><span class="lg">Assistir aos </span>Episódios</a><button type="button" class="btn small verde open"><span class="lg">Quero receber as atualizações</span><span class="sm">Receber</span></button></div></nav>
@@ -483,9 +492,9 @@ dialog form{grid-template-columns:minmax(0,1fr)}
 </div></section>
 
 
-<section id="apresentadora" class="house presenter"><i class="loop" aria-hidden="true"></i><div class="wrap two" style="align-items:center"><div class="photo-slot">Foto da Iza Valadão em obra<br>(a receber)</div>
+<section id="apresentadora" class="house presenter"><i class="loop" aria-hidden="true"></i><div class="wrap two" style="align-items:center"><div class="photo-slot"><img loading="lazy" width="400" height="400" src="assets/6b9b028b95d2.webp" alt="Iza Valadão, engenheira civil e apresentadora"><span class="aviso">Foto provisória: aguardando a oficial</span></div>
 <div><p class="kicker">Apresentadora</p><h2>Iza Valadão</h2><p class="lead">Engenheira civil e apresentadora da Casa com Assinatura.</p>
-<p>À frente da websérie, Iza conduz as visitas aos empreendimentos e conversas com os profissionais envolvidos, apresentando os diferenciais técnicos e as soluções sustentáveis de cada projeto.</p></div></div></section>
+<p>À frente da websérie, Iza conduz as visitas aos empreendimentos e conversas com os profissionais envolvidos, apresentando os diferenciais técnicos e as soluções sustentáveis de cada projeto.</p><div class="iza-redes"><a href="https://www.instagram.com/izavaladao/" target="_blank" rel="noopener" aria-label="Instagram de Iza Valadão"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/in/iza-valad%C3%A3o-05512715b/" target="_blank" rel="noopener" aria-label="LinkedIn de Iza Valadão"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h3.600v11H4zM5.800 3.500a2.100 2.100 0 1 1 0 4.200 2.100 2.100 0 0 1 0-4.200ZM10 9h3.400v1.600c.6-1 1.900-1.9 3.700-1.9 3 0 3.900 1.900 3.900 4.800V20h-3.600v-5.800c0-1.5-.3-2.700-1.9-2.700-1.700 0-1.9 1.3-1.9 2.800V20H10z"/></svg></a></div></div></div></section>
 
 <section class="segue"><i class="loop" aria-hidden="true"></i><div class="wrap"><h2>Acompanhe a Casa com Assinatura.</h2>
 <p class="lead">A websérie também está presente nas redes sociais da Fundação Vanzolini. Acompanhe os bastidores, confira os principais momentos dos episódios e descubra conteúdos exclusivos sobre os empreendimentos participantes.</p>
